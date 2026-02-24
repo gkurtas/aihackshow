@@ -1,0 +1,46 @@
+.meter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 120px;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.bar {
+  flex: 1;
+  height: 6px;
+  background: var(--bg-input);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.fill.low {
+  background: var(--success);
+}
+
+.fill.medium {
+  background: var(--warning);
+}
+
+.fill.high {
+  background: var(--warning);
+}
+
+.fill.critical {
+  background: var(--danger);
+}
+
+.value {
+  font-size: 0.8rem;
+  font-weight: 600;
+  min-width: 1.5rem;
+}

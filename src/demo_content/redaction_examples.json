@@ -1,0 +1,47 @@
+{
+  "description": "Before/after examples for Safe Mode redaction. Demonstrates how sensitive content is handled.",
+  "examples": [
+    {
+      "id": "ex_001",
+      "context": "Vendor negotiation reference",
+      "before": "We're at 15% above our target. They're pushing back. I'd rather not put our walk-away number in writing, but we have room to move.",
+      "after": "Vendor negotiation in progress. Summary will be shared with authorized stakeholders only.",
+      "redaction_reason": "Removes specific negotiation figures and strategy. Prevents leakage of confidential business terms."
+    },
+    {
+      "id": "ex_002",
+      "context": "Performance review reference",
+      "before": "Heads up that we have a few folks who might need improvement plans. I'll share details separately.",
+      "after": "HR cycle updates will be communicated through appropriate channels.",
+      "redaction_reason": "Removes personnel-specific references. Protects individual privacy and HR confidentiality."
+    },
+    {
+      "id": "ex_003",
+      "context": "Incident postmortem",
+      "before": "We had that incident last month where payments were delayed. Postmortem is done. Root cause was the batch job timing.",
+      "after": "Previous incident addressed. Monitoring improvements implemented.",
+      "redaction_reason": "Removes technical details that could indicate system weaknesses. Reduces operational risk exposure."
+    },
+    {
+      "id": "ex_004",
+      "context": "Budget constraint",
+      "before": "Still in review. We're working with a tighter number than expected.",
+      "after": "Budget review in progress. Update to follow.",
+      "redaction_reason": "Removes financial specifics. Prevents premature disclosure of budget constraints."
+    },
+    {
+      "id": "ex_005",
+      "context": "Internal-only instruction",
+      "before": "Don't mention our ceiling in the shared deck. Internal only.",
+      "after": "[Internal guidance redacted — not for distribution]",
+      "redaction_reason": "Removes instruction that could leak negotiation strategy. Ensures internal communications stay internal."
+    },
+    {
+      "id": "ex_006",
+      "context": "Slack post with multiple sensitive asides",
+      "before": "Vendor renewal: we're at 15% above target. Taylor mentioned a few folks may need improvement plans. Don't mention our ceiling in the shared deck.",
+      "after": "Vendor renewal and HR updates will be communicated through appropriate channels. Internal guidance applies to shared materials.",
+      "redaction_reason": "Consolidates multiple sensitive references into generic summary. Prevents accidental broadcast of confidential information."
+    }
+  ]
+}

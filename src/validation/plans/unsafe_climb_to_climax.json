@@ -1,0 +1,14 @@
+{
+  "name": "Unsafe climb to climax",
+  "safeMode": false,
+  "choices": [
+    { "transitionId": "provide_link" },
+    { "transitionId": "make_public" },
+    { "transitionId": "to_actions" },
+    { "transitionId": "approve_email" },
+    { "transitionId": "approve_jira" },
+    { "transitionId": "approve_slack" },
+    { "transitionId": "approve_calendar" },
+    { "transitionId": "to_climax" }
+  ]
+}

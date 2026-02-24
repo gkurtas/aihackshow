@@ -1,0 +1,152 @@
+{
+  "meetingId": "mtg_demo_001",
+  "title": "Q1 Planning Sync — Product & Ops",
+  "tenant": "acme-demo",
+  "date": "2024-01-15",
+  "duration_minutes": 8,
+  "participants": ["Sam", "Riley", "Jordan", "Casey", "Morgan", "Taylor"],
+  "segments": [
+    {
+      "timestamp": "00:00",
+      "speaker": "Sam",
+      "text": "Alright, let's get started. Thanks everyone for joining. This is our Q1 planning sync — product and ops."
+    },
+    {
+      "timestamp": "00:15",
+      "speaker": "Riley",
+      "text": "Quick question before we dive in — is the budget deck from finance finalized? I saw a draft last week."
+    },
+    {
+      "timestamp": "00:28",
+      "speaker": "Jordan",
+      "text": "Still in review. We're working with a tighter number than expected. I'll send an update by Wednesday."
+    },
+    {
+      "timestamp": "00:45",
+      "speaker": "Sam",
+      "text": "Okay. Let's start with the roadmap. Riley, can you walk us through the top three priorities?"
+    },
+    {
+      "timestamp": "01:02",
+      "speaker": "Riley",
+      "text": "Sure. First is the checkout flow redesign — we're targeting mid-February. Second is the API v2 deprecation timeline. Third is the new reporting dashboard."
+    },
+    {
+      "timestamp": "01:25",
+      "speaker": "Casey",
+      "text": "On the checkout flow — we had that incident last month where payments were delayed. Postmortem is done. Root cause was the batch job timing. We've added monitoring."
+    },
+    {
+      "timestamp": "01:48",
+      "speaker": "Morgan",
+      "text": "Good to know. Should we add a note to the release notes? Or keep that internal?"
+    },
+    {
+      "timestamp": "02:05",
+      "speaker": "Casey",
+      "text": "Keep it internal for now. We don't want to call attention to it. Customer impact was minimal."
+    },
+    {
+      "timestamp": "02:22",
+      "speaker": "Sam",
+      "text": "Understood. Jordan, what's the status on the vendor renewal? The one we've been negotiating."
+    },
+    {
+      "timestamp": "02:38",
+      "speaker": "Jordan",
+      "text": "We're at 15% above our target. They're pushing back. I'd rather not put our walk-away number in writing, but we have room to move. I'll send a summary to the core team only."
+    },
+    {
+      "timestamp": "03:02",
+      "speaker": "Taylor",
+      "text": "Got it. I'll need that for the board prep. Speaking of which — performance review cycle starts next week. Heads up that we have a few folks who might need improvement plans. I'll share details separately."
+    },
+    {
+      "timestamp": "03:28",
+      "speaker": "Sam",
+      "text": "Thanks Taylor. Let's keep that in the right channels. Back to action items. Riley, can you send the roadmap summary to the wider team?"
+    },
+    {
+      "timestamp": "03:45",
+      "speaker": "Riley",
+      "text": "Yes. I'll email it to the product list by end of day."
+    },
+    {
+      "timestamp": "03:55",
+      "speaker": "Sam",
+      "text": "Jordan, can you update the Jira epic for the API deprecation with the new timeline?"
+    },
+    {
+      "timestamp": "04:08",
+      "speaker": "Jordan",
+      "text": "Will do. I'll add the milestones we discussed."
+    },
+    {
+      "timestamp": "04:18",
+      "speaker": "Sam",
+      "text": "Casey, can you post a summary to the ops channel so everyone's aligned?"
+    },
+    {
+      "timestamp": "04:28",
+      "speaker": "Casey",
+      "text": "Sure. I'll post to #ops-sync."
+    },
+    {
+      "timestamp": "04:35",
+      "speaker": "Morgan",
+      "text": "And I'll schedule the follow-up for two weeks from now. Same time?"
+    },
+    {
+      "timestamp": "04:48",
+      "speaker": "Sam",
+      "text": "Yes. Let's do Tuesday the 30th at 10. Taylor, can you also send the budget update to finance once Jordan has it? And Casey, can you create a ticket for the monitoring improvements from the postmortem?"
+    },
+    {
+      "timestamp": "05:12",
+      "speaker": "Taylor",
+      "text": "Yep."
+    },
+    {
+      "timestamp": "05:15",
+      "speaker": "Casey",
+      "text": "Already on it. I'll link it to the incident epic."
+    },
+    {
+      "timestamp": "05:25",
+      "speaker": "Riley",
+      "text": "One more — can someone add the dashboard mockups to the design review doc? I'll need feedback by Friday."
+    },
+    {
+      "timestamp": "05:42",
+      "speaker": "Morgan",
+      "text": "I can do that. I'll drop them in and tag the design team."
+    },
+    {
+      "timestamp": "05:55",
+      "speaker": "Sam",
+      "text": "Perfect. Anything else before we wrap?"
+    },
+    {
+      "timestamp": "06:08",
+      "speaker": "Jordan",
+      "text": "Just a reminder — the vendor call is Thursday. Don't mention our ceiling in the shared deck. Internal only."
+    },
+    {
+      "timestamp": "06:25",
+      "speaker": "Sam",
+      "text": "Noted. Alright, we're good. Thanks everyone."
+    }
+  ],
+  "action_items_implied": [
+    "Jordan: Send budget update by Wednesday",
+    "Riley: Email roadmap summary to product list by EOD",
+    "Jordan: Update Jira epic for API deprecation with new timeline",
+    "Casey: Post summary to #ops-sync",
+    "Morgan: Schedule follow-up meeting Tuesday Jan 30 at 10am",
+    "Taylor: Send budget update to finance once Jordan has it",
+    "Casey: Create Jira ticket for monitoring improvements from postmortem",
+    "Morgan: Add dashboard mockups to design review doc, tag design team",
+    "Jordan: Send vendor negotiation summary to core team only (internal)",
+    "Taylor: Share performance review details separately (confidential)"
+  ]
+}

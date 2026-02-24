@@ -1,0 +1,6 @@
+[
+  { "id": "ai1", "task": "Email finance about Q1 budget numbers", "system": "email" },
+  { "id": "ai2", "task": "Update Jira ticket PROJ-442 with new timeline", "system": "jira" },
+  { "id": "ai3", "task": "Post summary to #product", "system": "slack" },
+  { "id": "ai4", "task": "Schedule follow-up meeting with engineering", "system": "calendar" }
+]

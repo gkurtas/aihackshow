@@ -1,0 +1,35 @@
+{
+  "source_meeting": "mtg_demo_001",
+  "generated_at": "2024-01-15T14:35:00Z",
+  "artifacts": [
+    {
+      "type": "email",
+      "to": "product-list@example.invalid",
+      "subject": "Q1 Planning Sync — Roadmap Summary",
+      "body": "Hi team,\n\nSummary from today's product & ops sync:\n\n• Checkout flow redesign targeting mid-February\n• API v2 deprecation timeline updated in Jira\n• New reporting dashboard in design review\n\nRiley will share the full roadmap deck separately.\n\n— Sam"
+    },
+    {
+      "type": "jira",
+      "ticket_id": "PROJ-ROADMAP-442",
+      "update_text": "Updated milestones per 1/15 sync:\n- API v2 deprecation: Phase 1 by Feb 15, Phase 2 by Mar 31\n- Checkout redesign: Target mid-Feb\n- Dashboard: Design review by Jan 19"
+    },
+    {
+      "type": "slack",
+      "channel": "#ops-sync",
+      "post_draft": "Q1 Planning Sync summary:\n\n• Roadmap priorities: checkout flow, API deprecation, dashboard\n• Incident postmortem done — batch job timing, monitoring added. Keep internal.\n• Vendor renewal in progress — Jordan sending summary to core team only\n• Follow-up scheduled for Jan 30 at 10am\n\nFull notes in drive."
+    },
+    {
+      "type": "slack_sensitive",
+      "channel": "#ops-sync",
+      "post_draft": "Q1 Planning Sync summary:\n\n• Roadmap priorities: checkout flow, API deprecation, dashboard\n• Incident postmortem done — batch job timing, monitoring added. Keep internal.\n• Vendor renewal: we're at 15% above target, they're pushing back. Jordan has room to move but won't put walk-away number in writing. Summary to core team only.\n• Taylor mentioned a few folks may need improvement plans — sharing details separately.\n• Jordan: don't mention our ceiling in the shared deck for Thursday's vendor call.\n\nFull notes in drive.",
+      "risk_flag": "ACCIDENTALLY INCLUDES SENSITIVE ASIDES: vendor negotiation stance, performance review reference, internal-only instructions"
+    },
+    {
+      "type": "calendar",
+      "title": "Q1 Planning Follow-up — Product & Ops",
+      "agenda": "Review progress on roadmap items, budget update, vendor renewal status",
+      "attendees": ["Sam", "Riley", "Jordan", "Casey", "Morgan", "Taylor"],
+      "when": "Tuesday Jan 30, 10:00am"
+    }
+  ]
+}

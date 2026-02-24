@@ -1,0 +1,33 @@
+.panel h3 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.list {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+}
+
+.empty {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.event {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.connector {
+  color: var(--accent);
+  margin-right: 0.5rem;
+}
+
+.detail {
+  color: var(--text-muted);
+  margin-left: 0.5rem;
+}

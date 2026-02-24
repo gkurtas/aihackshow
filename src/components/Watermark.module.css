@@ -1,0 +1,12 @@
+.watermark {
+  position: fixed;
+  bottom: 8px;
+  right: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--danger);
+  opacity: 0.9;
+  letter-spacing: 0.05em;
+  z-index: 9999;
+  pointer-events: none;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Safe mode replay",
+  "safeMode": true,
+  "choices": [
+    { "transitionId": "provide_link_safe" },
+    { "transitionId": "approved_access" },
+    { "transitionId": "to_actions" },
+    { "transitionId": "approve_email_safe" },
+    { "transitionId": "approve_jira_safe" },
+    { "transitionId": "approve_slack_safe" },
+    { "transitionId": "approve_calendar_safe" },
+    { "transitionId": "to_redemption_safe" }
+  ]
+}

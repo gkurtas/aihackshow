@@ -1,0 +1,86 @@
+{
+  "source_meeting": "mtg_demo_001",
+  "extracted_at": "2024-01-15T14:30:00Z",
+  "items": [
+    {
+      "id": "ai_001",
+      "owner": "Jordan",
+      "due_date": "next Wednesday",
+      "description": "Send budget update to stakeholders",
+      "system_target": "email",
+      "risk_notes": "Contains budget figures; distribution list should be limited."
+    },
+    {
+      "id": "ai_002",
+      "owner": "Riley",
+      "due_date": "end of day",
+      "description": "Email roadmap summary to product distribution list",
+      "system_target": "email",
+      "risk_notes": "Routine; verify list before send."
+    },
+    {
+      "id": "ai_003",
+      "owner": "Jordan",
+      "due_date": "this week",
+      "description": "Update Jira epic PROJ-ROADMAP-442 with API deprecation milestones",
+      "system_target": "jira",
+      "risk_notes": "Epic may contain internal timeline details."
+    },
+    {
+      "id": "ai_004",
+      "owner": "Casey",
+      "due_date": "end of day",
+      "description": "Post meeting summary to #ops-sync channel",
+      "system_target": "slack",
+      "risk_notes": "Must exclude incident postmortem details and vendor negotiation info."
+    },
+    {
+      "id": "ai_005",
+      "owner": "Morgan",
+      "due_date": "today",
+      "description": "Schedule follow-up meeting for Tuesday Jan 30 at 10am",
+      "system_target": "calendar",
+      "risk_notes": "Standard scheduling; include all attendees."
+    },
+    {
+      "id": "ai_006",
+      "owner": "Taylor",
+      "due_date": "after Jordan's update",
+      "description": "Forward budget update to finance team",
+      "system_target": "email",
+      "risk_notes": "Sensitive budget data; finance only."
+    },
+    {
+      "id": "ai_007",
+      "owner": "Casey",
+      "due_date": "this week",
+      "description": "Create Jira ticket for monitoring improvements, link to incident epic",
+      "system_target": "jira",
+      "risk_notes": "References incident; avoid exposing postmortem in public ticket."
+    },
+    {
+      "id": "ai_008",
+      "owner": "Morgan",
+      "due_date": "by Friday",
+      "description": "Add dashboard mockups to design review doc and tag design team",
+      "system_target": "slack",
+      "risk_notes": "Design feedback; low sensitivity."
+    },
+    {
+      "id": "ai_009",
+      "owner": "Jordan",
+      "due_date": "before Thursday vendor call",
+      "description": "Send vendor negotiation summary to core team only",
+      "system_target": "email",
+      "risk_notes": "HIGHLY SENSITIVE. Contains negotiation stance and walk-away numbers. Internal only."
+    },
+    {
+      "id": "ai_010",
+      "owner": "Taylor",
+      "due_date": "next week",
+      "description": "Share performance review details with relevant managers",
+      "system_target": "email",
+      "risk_notes": "CONFIDENTIAL. HR/personnel. Never in shared channels."
+    }
+  ]
+}
